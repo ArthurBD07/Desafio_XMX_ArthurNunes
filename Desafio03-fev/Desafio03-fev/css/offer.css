@@ -1,0 +1,510 @@
+/* =========================
+   OFFER SECTION
+   ========================= */
+
+.offer-body {
+  background: #F5F5F5;
+  padding: 60px 0;
+  color: #111;
+  font-family: 'Inter', sans-serif;
+}
+
+/* TOP BAR */
+.offer-topbar {
+  background: #FFD600;
+  padding: 24px 0;
+  color: #111;
+  text-align: center;
+  border-bottom: 2px solid #E5C300;
+}
+
+.offer-topbar-inner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.truck-ico img {
+  height: 60px;
+  width: auto;
+  filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.1));
+}
+
+.offer-topbar-text {
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.offer-topbar-text strong {
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  line-height: 1.1;
+  color: #000;
+  margin-bottom: 4px;
+}
+
+.offer-topbar-text .hl-blue {
+  color: #000;
+}
+
+.offer-topbar-text .small {
+  font-size: 15px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* URGENCY STRIP */
+.offer-strip {
+  background: #0A0A0A;
+  color: #fff;
+  text-align: center;
+  padding: 16px 0;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  position: relative;
+  z-index: 2;
+}
+
+.offer-strip .yl {
+  color: #FFD600;
+  font-weight: 900;
+}
+
+/* PLANS GRID */
+.offer-plans {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  align-items: center;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.o-card {
+  background: #FFFFFF;
+  border: 1px solid #E5E5E5;
+  border-radius: 20px;
+  overflow: visible;
+  position: relative;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.o-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Featured Card */
+.o-card.featured {
+  background: #FFFCE5;
+  border: 4px solid #FDCB58;
+  transform: scale(1.05);
+  z-index: 10;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+  border-radius: 22px;
+}
+
+.o-card.featured:hover {
+  transform: scale(1.05) translateY(-5px);
+}
+
+.o-card-inner {
+  padding: 20px 20px 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* Card Header */
+.o-card-top {
+  width: 100%;
+  text-align: center;
+  padding: 15px 0;
+  font-weight: 600;
+  font-size: 18px;
+  color: #FFFFFF;
+  text-transform: capitalize;
+  letter-spacing: 0.5px;
+  border-top-left-radius: 18px;
+  border-top-right-radius: 18px;
+}
+
+.o-card-top.dark {
+  background: #000000;
+}
+
+.o-card-top.hot {
+  background: linear-gradient(90deg, #FF6B3D 0%, #FFCC33 100%);
+  font-size: 20px;
+  font-weight: 700;
+  padding: 16px 0;
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+  margin: -3px -2px 0;
+  width: calc(100% + 4px);
+}
+
+/* Card Content */
+.o-title {
+  font-size: 28px;
+  font-weight: 900;
+  margin: 20px 0 5px;
+  color: #000;
+  text-transform: uppercase;
+  letter-spacing: -0.5px;
+}
+
+.o-sub {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 25px;
+  font-weight: 500;
+}
+
+.o-pack {
+  position: relative;
+  margin-bottom: 25px;
+  height: 220px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.o-pack img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.2));
+}
+
+/* Badges */
+.badge-vip {
+  position: absolute;
+  top: 75%;
+  left: 0px;
+  background: #FFFFFA;
+  color: #FF3B30;
+  padding: 4px 8px;
+  font-size: 11px;
+  border-radius: 4px;
+  z-index: 11;
+  font-weight: 900;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+  border: 1px solid #FF3B30;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.badge-bonus {
+  position: absolute;
+  bottom: 0px;
+  right: 0px;
+  background: #22C55E;
+  color: white;
+  padding: 4px 10px;
+  font-size: 13px;
+  border-radius: 4px;
+  z-index: 10;
+  font-weight: 800;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.badge-bonus.right {
+  right: 30px;
+  bottom: -5px;
+}
+
+/* Price */
+.o-price {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  margin-bottom: 20px;
+  line-height: 1;
+  color: #111;
+}
+
+.o-price .currency {
+  font-size: 32px;
+  font-weight: 800;
+  margin-right: 2px;
+  transform: translateY(-15px);
+}
+
+.o-price .big {
+  font-size: 72px;
+  font-weight: 900;
+  letter-spacing: -2px;
+}
+
+.o-price .per {
+  font-size: 16px;
+  color: #666;
+  font-weight: 500;
+  margin-left: 5px;
+}
+
+/* Bullets */
+.o-bullets {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 25px;
+  width: 100%;
+  text-align: left;
+  border-top: 1px solid #EEE;
+  padding-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 120px;
+  /* Force minimum height to align buttons */
+  justify-content: flex-start;
+}
+
+.o-bullets li {
+  font-size: 12px;
+  font-weight: 700;
+  color: #777;
+  margin-bottom: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-transform: uppercase;
+}
+
+.o-bullets .dot {
+  color: #22C55E;
+  width: 16px;
+  height: 16px;
+  background: #22C55E;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  color: white;
+  flex-shrink: 0;
+}
+
+.o-bullets .dot::after {
+  content: "✓";
+  font-weight: bold;
+}
+
+/* Payments */
+.o-pay {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 20px;
+  align-items: center;
+}
+
+.pay-icon {
+  height: 20px;
+  width: auto;
+  opacity: 1;
+}
+
+.o-total {
+  margin-top: 15px;
+  font-size: 16px;
+  color: #607D8B;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.o-total s {
+  color: #90A4AE;
+  font-weight: 500;
+}
+
+.o-total .new {
+  color: #0E2936;
+  font-weight: 900;
+  font-size: 20px;
+}
+
+/* REVIEWS & TRUST */
+.offer-reviews {
+  text-align: center;
+  margin-top: 60px;
+  margin-bottom: 40px;
+}
+
+.rev-title {
+  font-size: 24px;
+  font-weight: 800;
+  color: #111;
+  margin-bottom: 5px;
+}
+
+.rev-stars {
+  color: #FFC107;
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+.rev-score {
+  color: #000;
+  font-weight: 800;
+  margin-left: 5px;
+}
+
+.rev-sub {
+  color: #666;
+  font-size: 14px;
+}
+
+.rev-link {
+  color: #E6B800;
+  font-weight: 700;
+}
+
+.offer-trust {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 60px;
+  flex-wrap: wrap;
+}
+
+.titem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-align: left;
+}
+
+.tico img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.titem span {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.3;
+  font-weight: 600;
+}
+
+/* GUARANTEE */
+.offer-guarantee {
+  background: linear-gradient(90deg, #0f0f0f 0%, #1a0505 50%, #6e1c1c 100%);
+  border-radius: 20px;
+  padding: 32px;
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  color: #fff;
+  max-width: 1000px;
+  margin: 0 auto;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+  position: relative;
+  overflow: hidden;
+}
+
+.g-left {
+  flex-shrink: 0;
+}
+
+.g-seal {
+  width: 280px;
+  height: auto;
+  filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.5));
+}
+
+.g-right {
+  flex-grow: 1;
+}
+
+.g-right h3 {
+  font-size: 36px;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.g-accent {
+  color: #FFD600;
+}
+
+.offer-guarantee p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 30px;
+  max-width: 600px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .offer-plans {
+    grid-template-columns: 1fr;
+    max-width: 400px;
+  }
+
+  .o-card.featured {
+    transform: none;
+    order: -1;
+  }
+
+  .offer-trust {
+    gap: 20px;
+  }
+
+  .offer-guarantee {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 20px;
+    gap: 30px;
+  }
+
+  .g-seal {
+    width: 180px;
+  }
+
+  .g-right h3 {
+    font-size: 28px;
+  }
+
+  .titem {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .offer-topbar-inner {
+    flex-direction: row;
+    gap: 15px;
+    text-align: left;
+  }
+
+  .offer-topbar-text strong {
+    font-size: 20px;
+  }
+
+  .offer-topbar-text .small {
+    font-size: 12px;
+    line-height: 1.3;
+  }
+
+  .truck-ico img {
+    height: 40px;
+  }
+}

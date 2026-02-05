@@ -1,0 +1,48 @@
+/* =========================
+   PRICING
+   ========================= */
+.pricing {
+  background: #f9f9f9;
+  padding: 70px 0 100px;
+}
+
+.pricing-head {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.pricing-head h2 {
+  font-size: 36px;
+  font-weight: 900;
+}
+
+.pricing-head .brand {
+  color: var(--orange);
+}
+
+.plans {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.plan {
+  border: 2px solid #e0e0e0;
+  border-radius: 20px;
+  background: #fff;
+  overflow: hidden;
+}
+
+.plan-top {
+  height: 40px;
+  display: grid;
+  place-items: center;
+  background: #222;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.plan.hot .plan-top {
+  background: linear-gradient(90deg, #ff4a4a, var(--orange));
+}
