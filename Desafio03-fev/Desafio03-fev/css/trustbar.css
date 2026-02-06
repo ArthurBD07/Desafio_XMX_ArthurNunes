@@ -1,5 +1,5 @@
 /* =========================
-   TRUSTBAR
+   TRUSTBAR - COM LINHAS HORIZONTAIS ALINHADAS
    ========================= */
 .trustbar {
   background: #FACC15;
@@ -62,7 +62,7 @@
   color: #1a1a1a;
 }
 
-/* DIVIDER */
+/* DIVIDER (DESKTOP) */
 .divider {
   width: 1px;
   height: 40px;
@@ -70,11 +70,11 @@
 }
 
 /* =========================
-   MOBILE RESPONSIVE
+   MOBILE RESPONSIVE - LINHAS ALINHADAS COM TEXTO
    ========================= */
 @media (max-width: 900px) {
   .trustbar {
-    padding: 0;
+    padding: 16px 0;
   }
 
   .trustbar-grid {
@@ -82,38 +82,33 @@
     flex-direction: column;
     gap: 0;
     width: 100%;
+    padding: 0 24px;
   }
 
   .trust-item {
     width: 100%;
-    justify-content: flex-start;
-    padding: 20px 0;
-    padding-left: 40px;
+    padding: 22px 0;
+    position: relative;
   }
 
-  .divider {
-    width: 90%;
+  /* Linha horizontal apenas abaixo do texto */
+  .trust-item::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 66px;
+    right: 0;
     height: 1px;
-    background-color: rgba(0, 0, 0, 0.1);
-    margin: 0 auto;
+    background-color: rgba(0, 0, 0, 0.15);
   }
 
-  .trust-ico {
-    width: 48px;
-    height: 48px;
-    margin-right: 15px;
+  /* Remove a linha do último item */
+  .trust-item:last-child::after {
+    display: none;
   }
 
-  .trust-ico img {
-    width: 100%;
-    height: 100%;
-  }
-
-  .trust-txt strong {
-    font-size: 16px;
-  }
-
-  .trust-txt span {
-    font-size: 15px;
+  /* Esconde os dividers verticais no mobile */
+  .divider {
+    display: none;
   }
 }

@@ -320,3 +320,42 @@
     display: none;
   }
 }
+
+/* =========================
+   RESPONSIVE (GLOBAL)
+   ========================= */
+@media (max-width: 992px) {
+
+  /* HERO */
+  .hero-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 0;
+  }
+
+  .hero-left {
+    order: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero-right {
+    order: 1;
+    height: 420px;
+    margin-bottom: 20px;
+  }
+
+  .hero-title {
+    font-size: 36px;
+  }
+
+  .hero-text {
+    margin-inline: auto;
+  }
+
+  .hero-list {
+    grid-template-columns: 1fr;
+  }
+}
+
